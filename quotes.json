@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-02T08:45:31Z",
-  "worker_updated_q": 1796201130506,
-  "worker_updated_kr": 1796201131067,
+  "updated": "2026-12-02T15:49:49Z",
+  "worker_updated_q": 1796226586781,
+  "worker_updated_kr": 1796226589470,
   "us": {
     "gspc": {
-      "price": 7404.2,
-      "changePct": 0.81,
-      "prevClose": 7344.73,
-      "ts": 1796161835
+      "price": 7399.04,
+      "changePct": -0.07,
+      "prevClose": 7404.2,
+      "ts": 1796226585
     },
     "ixic": {
-      "price": 24800.05,
-      "changePct": 1.31,
-      "prevClose": 24479.21,
-      "ts": 1796163359
+      "price": 24613.93,
+      "changePct": -0.75,
+      "prevClose": 24800.05,
+      "ts": 1796226583
     },
     "dji": {
-      "price": 50935.33,
-      "changePct": 0.22,
-      "prevClose": 50823.73,
-      "ts": 1796161831
+      "price": 51268.08,
+      "changePct": 0.65,
+      "prevClose": 50935.33,
+      "ts": 1796226586
     }
   },
   "kr": {
@@ -32,12 +32,12 @@
       "changePct": 0.07
     },
     "samsung": {
-      "price": 194600,
-      "changePct": 0.72
+      "price": 192000,
+      "changePct": -0.62
     },
     "hynix": {
-      "price": 1288000,
-      "changePct": 2.22
+      "price": 1265000,
+      "changePct": 0.4
     }
   },
   "cn": {
