@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08T08:00:31Z",
-  "worker_updated_q": 1796716830521,
-  "worker_updated_kr": 1796716831076,
+  "updated": "2026-12-08T08:15:32Z",
+  "worker_updated_q": 1796717730499,
+  "worker_updated_kr": 1796717732251,
   "us": {
     "gspc": {
       "price": 7222.54,
       "changePct": -1.02,
       "prevClose": 7297.07,
-      "ts": 1796679459
+      "ts": 1796677200
     },
     "ixic": {
       "price": 23826.04,
@@ -16,10 +16,10 @@
       "ts": 1796681759
     },
     "dji": {
-      "price": 50420.61,
+      "price": 50420.6,
       "changePct": -0.67,
       "prevClose": 50760.79,
-      "ts": 1796680103
+      "ts": 1796677200
     }
   },
   "kr": {
@@ -32,12 +32,12 @@
       "changePct": 3.15
     },
     "samsung": {
-      "price": 187500,
-      "changePct": 1.08
+      "price": 186900,
+      "changePct": 0.75
     },
     "hynix": {
-      "price": 1273000,
-      "changePct": 3.16
+      "price": 1267000,
+      "changePct": 2.67
     }
   },
   "cn": {
@@ -51,13 +51,13 @@
       "price": 10768.18,
       "changePct": 1.59,
       "prevClose": 10599.24,
-      "ts": 1796715871
+      "ts": 1796716771
     },
     "hsi": {
-      "price": 22573.15,
-      "changePct": 0.99,
+      "price": 22568.66,
+      "changePct": 0.97,
       "prevClose": 22351.86,
-      "ts": 1796715928
+      "ts": 1796716828
     }
   }
 }
