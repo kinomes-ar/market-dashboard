@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T01:30:31Z",
-  "worker_updated_q": 1797211830791,
-  "worker_updated_kr": 1797211831066,
+  "updated": "2026-12-14T01:45:31Z",
+  "worker_updated_q": 1797212730556,
+  "worker_updated_kr": 1797212731131,
   "us": {
     "gspc": {
       "price": 7066.17,
@@ -24,40 +24,40 @@
   },
   "kr": {
     "kospi": {
-      "price": 5176.87,
-      "changePct": 2.22
+      "price": 5146.56,
+      "changePct": 1.62
     },
     "kosdaq": {
-      "price": 733.56,
-      "changePct": 3.63
+      "price": 730.39,
+      "changePct": 3.18
     },
     "samsung": {
-      "price": 178700,
-      "changePct": 1.59
+      "price": 177700,
+      "changePct": 1.02
     },
     "hynix": {
-      "price": 1213000,
-      "changePct": 4.12
+      "price": 1202000,
+      "changePct": 3.18
     }
   },
   "cn": {
     "sse": {
-      "price": 3629.1,
-      "changePct": -0.65,
-      "prevClose": 3652.71,
-      "ts": 1796972425
+      "price": 3633.79,
+      "changePct": 0.13,
+      "prevClose": 3629.1,
+      "ts": 1797211825
     },
     "szse": {
-      "price": 10684.36,
-      "changePct": -1.03,
-      "prevClose": 10795.1,
-      "ts": 1796977753
+      "price": 10774.67,
+      "changePct": 0.85,
+      "prevClose": 10684.36,
+      "ts": 1797211828
     },
     "hsi": {
-      "price": 22227.41,
-      "changePct": -0.88,
-      "prevClose": 22424.43,
-      "ts": 1796976538
+      "price": 22375.93,
+      "changePct": 0.67,
+      "prevClose": 22227.41,
+      "ts": 1797211828
     }
   }
 }
