@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T22:15:36Z",
-  "worker_updated_q": 1797286534632,
-  "worker_updated_kr": 1797286536138,
+  "updated": "2026-12-14T22:30:35Z",
+  "worker_updated_q": 1797287434440,
+  "worker_updated_kr": 1797287435925,
   "us": {
     "gspc": {
       "price": 6984.58,
@@ -13,7 +13,7 @@
       "price": 23308.75,
       "changePct": -1.18,
       "prevClose": 23587.96,
-      "ts": 1797286533
+      "ts": 1797286559
     },
     "dji": {
       "price": 48499.55,
