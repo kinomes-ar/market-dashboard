@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-15T20:30:35Z",
-  "worker_updated_q": 1797366634593,
-  "worker_updated_kr": 1797366635901,
+  "updated": "2026-12-15T20:45:35Z",
+  "worker_updated_q": 1797367534732,
+  "worker_updated_kr": 1797367535944,
   "us": {
     "gspc": {
-      "price": 6934.64,
-      "changePct": -0.72,
+      "price": 6933.47,
+      "changePct": -0.73,
       "prevClose": 6984.58,
-      "ts": 1797366633
+      "ts": 1797367524
     },
     "ixic": {
-      "price": 23263.37,
-      "changePct": -0.19,
+      "price": 23272.48,
+      "changePct": -0.16,
       "prevClose": 23308.75,
-      "ts": 1797366629
+      "ts": 1797367532
     },
     "dji": {
-      "price": 47925.71,
-      "changePct": -1.18,
+      "price": 47930.69,
+      "changePct": -1.17,
       "prevClose": 48499.55,
-      "ts": 1797366623
+      "ts": 1797367532
     }
   },
   "kr": {
