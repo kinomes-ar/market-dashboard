@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T08:45:31Z",
-  "worker_updated_q": 1797410730507,
-  "worker_updated_kr": 1797410731074,
+  "updated": "2026-12-16T09:00:10Z",
+  "worker_updated_q": 1797411609491,
+  "worker_updated_kr": 1797411610837,
   "us": {
     "gspc": {
       "price": 6893.46,
@@ -32,12 +32,12 @@
       "changePct": -1.08
     },
     "samsung": {
-      "price": 174400,
-      "changePct": 1.57
+      "price": 174300,
+      "changePct": 1.51
     },
     "hynix": {
-      "price": 1183000,
-      "changePct": 2.42
+      "price": 1180000,
+      "changePct": 2.16
     }
   },
   "cn": {
