@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-25T05:45:31Z",
-  "worker_updated_q": 1798177530447,
-  "worker_updated_kr": 1798177531435,
+  "updated": "2026-12-25T06:00:31Z",
+  "worker_updated_q": 1798178430455,
+  "worker_updated_kr": 1798178431447,
   "us": {
     "gspc": {
       "price": 7430.93,
@@ -42,16 +42,16 @@
   },
   "cn": {
     "sse": {
-      "price": 3565.96,
-      "changePct": -0.5,
+      "price": 3556.76,
+      "changePct": -0.75,
       "prevClose": 3583.72,
-      "ts": 1798176625
+      "ts": 1798177525
     },
     "szse": {
-      "price": 10360.56,
-      "changePct": -1.12,
+      "price": 10319.43,
+      "changePct": -1.51,
       "prevClose": 10478.06,
-      "ts": 1798176628
+      "ts": 1798177528
     },
     "hsi": {
       "price": 22697.41,
