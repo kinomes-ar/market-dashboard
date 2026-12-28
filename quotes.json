@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T08:45:31Z",
-  "worker_updated_q": 1798447530438,
-  "worker_updated_kr": 1798447531602,
+  "updated": "2026-12-28T14:03:20Z",
+  "worker_updated_q": 1798466599427,
+  "worker_updated_kr": 1798466600839,
   "us": {
     "gspc": {
       "price": 7430.93,
@@ -36,8 +36,8 @@
       "changePct": -2.5
     },
     "hynix": {
-      "price": 1123000,
-      "changePct": -4.67
+      "price": 1119000,
+      "changePct": -5.01
     }
   },
   "cn": {
