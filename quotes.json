@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T08:30:31Z",
-  "worker_updated_q": 1798619430481,
-  "worker_updated_kr": 1798619431066,
+  "updated": "2026-12-30T08:45:31Z",
+  "worker_updated_q": 1798620330542,
+  "worker_updated_kr": 1798620331984,
   "us": {
     "gspc": {
       "price": 7393.4,
@@ -51,7 +51,7 @@
       "price": 10324.18,
       "changePct": 0.06,
       "prevClose": 10317.81,
-      "ts": 1798618510
+      "ts": 1798619350
     },
     "hsi": {
       "price": 22723.81,
