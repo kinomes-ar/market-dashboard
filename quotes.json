@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01T04:30:31Z",
-  "worker_updated_q": 1798777830506,
-  "worker_updated_kr": 1798777831077,
+  "updated": "2027-01-01T04:45:32Z",
+  "worker_updated_q": 1798778730948,
+  "worker_updated_kr": 1798778732397,
   "us": {
     "gspc": {
       "price": 7265.61,
       "changePct": -0.9,
       "prevClose": 7331.44,
-      "ts": 1798750800
+      "ts": 1798752626
     },
     "ixic": {
       "price": 24493.17,
